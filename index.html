@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>My Blog</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1 class="logo">My Blog</h1>
+    <nav>
+      <ul id="nav-list">
+        <li><a href="#" data-post="all" class="active">Home</a></li>
+        <li><a href="#" data-post="post1">How to Learn HTML</a></li>
+        <li><a href="#" data-post="post2">CSS Tricks for Beginners</a></li>
+        <li><a href="#" data-post="post3">JavaScript: First Steps</a></li>
+      </ul>
+    </nav>
+    <div class="search-wrap">
+      <input id="search" placeholder="Search posts..." />
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section id="posts" class="posts-grid">
+    <!-- Posts will be injected here -->
+  </section>
+
+  <aside class="sidebar">
+    <div class="widget">
+      <h3>About</h3>
+      <p>This is a sample blog built as an assignment project using HTML, CSS, and JavaScript.</p>
+    </div>
+    <div class="widget">
+      <h3>Follow</h3>
+      <div class="socials">
+        <a href="#" onclick="share('twitter')">Twitter</a>
+        <a href="#" onclick="share('facebook')">Facebook</a>
+        <a href="#" onclick="share('linkedin')">LinkedIn</a>
+      </div>
+    </div>
+  </aside>
+</main>
+
+<!-- Post Template (hidden) -->
+<template id="post-template">
+  <article class="post">
+    <img class="post-image" src="" alt="">
+    <h2 class="post-title"></h2>
+    <div class="post-meta"></div>
+    <div class="post-content"></div>
+
+    <section class="comments">
+      <h3>Comments</h3>
+      <ul class="comments-list"></ul>
+      <form class="comment-form">
+        <input name="name" placeholder="Your name" required />
+        <textarea name="message" placeholder="Your comment" required></textarea>
+        <button type="submit">Post comment</button>
+      </form>
+    </section>
+  </article>
+</template>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© My Blog • Built with HTML/CSS/JS</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
